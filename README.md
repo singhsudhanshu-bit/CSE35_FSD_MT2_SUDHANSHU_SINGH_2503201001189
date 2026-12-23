@@ -51,5 +51,3 @@ Prices from DummyJSON are displayed in USD. Checkout is a demo button and does n
 
 ## Test a route
 Open `http://localhost:5000/products` in your browser. You should see JSON returned by Express (which fetched the data from DummyJSON).
-## Frontend Preview
-![ShopEase Frontend Screenshot](./screenshots/frontend.png)
